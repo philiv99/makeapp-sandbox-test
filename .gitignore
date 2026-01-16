@@ -1,0 +1,7 @@
+# MakeApp sandbox ignore patterns
+*.log
+*.tmp
+node_modules/
+__pycache__/
+.env
+.venv/
